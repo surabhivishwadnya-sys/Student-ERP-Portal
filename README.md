@@ -60,11 +60,12 @@ The repository uses dummy/sample data for demonstration purposes.
 ### 4. CIE Marks
 ![CIE Marks](cie-marks.jpg)
 
-### 5. Academic Performance
+### 5. Timetable
+![Timetable](timetable.jpg)
+
+### 6. Academic Performance
 ![Academic Performance](academic-performance.jpg)
 
-### 6. Timetable
-![Timetable](timetable.jpg)
 
 ## 👩‍💻 Developer
 
