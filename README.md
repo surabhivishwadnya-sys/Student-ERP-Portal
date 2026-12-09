@@ -1,22 +1,73 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Student ERP Portal 📚
 
-# Run and deploy your AI Studio app
+An Android-based Student ERP Portal developed using **Kotlin** and **Google Sheets** to provide students with easy access to their academic information.
 
-This contains everything you need to run your app locally.
+## 🚀 Project Overview
 
-View your app in AI Studio: https://ai.studio/apps/39c67110-b8d5-45a7-9e6b-ceb6845dc238
+The Student ERP Portal is designed to simplify academic information management. Students can log in and view their academic records through a user-friendly Android application.
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+- **Student Login:** Student authentication using USN and date of birth.
+- **Attendance:** View attendance details.
+- **CIE Marks:** Access internal assessment marks.
+- **Academic Performance:** View SGPA and CGPA details.
+- **Timetable:** Check the academic timetable.
+- **Notice Board:** View important college announcements.
+- **Semester Details:** Access academic information across semesters.
 
+## 🛠️ Technologies Used
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+- Kotlin
+- Android Studio
+- Google Sheets
+- XML
+- Gradle
+
+## 📱 Application Platform
+
+Android application
+
+## 📊 Data Management
+
+Google Sheets is used as the data source for storing and retrieving student academic information.
+
+The repository uses sample/dummy data for demonstration purposes.
+
+## ⚙️ How to Run the Project
+
+**Prerequisites:**
+- Android Studio
+- Android SDK
+- Internet connection
+
+**Steps:**
+
+1. Clone or download this repository.
+2. Open Android Studio.
+3. Select **Open** and choose the downloaded project folder.
+4. Allow Gradle synchronization to complete.
+5. Configure the required Gemini API key locally if your build requires it. Refer to `.env.example`.
+6. If necessary, remove the following line from `app/build.gradle.kts` as indicated by the original project setup instructions:
+
+   `signingConfig = signingConfigs.getByName("debugConfig")`
+
+7. Run the application using an Android emulator or a physical Android device.
+
+**Important:** Never upload your actual API key or private credentials to GitHub.
+
+## 🔗 Project Link
+
+[View the original project in Google AI Studio](https://ai.studio/apps/39c67110-b8d5-45a7-9e6b-ceb6845dc238)
+
+## 👩‍💻 Developer
+
+**Surabhi R Vishwadnya**
+
+ECE Student | SDM College of Engineering and Technology, Dharwad
+
+[LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya/)
+
+---
+
+*Developed as an academic project to make student academic information more accessible through an Android application.*
