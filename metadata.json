@@ -1,0 +1,6 @@
+{
+  "name": "SDMCET Portal",
+  "description": "Premium SDM College of Engineering & Technology Student ERP Portal with real-time Google Sheets database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
