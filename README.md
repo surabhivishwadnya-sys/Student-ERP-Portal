@@ -46,6 +46,26 @@ The repository uses dummy/sample data for demonstration purposes.
 
 [View the project in Google AI Studio](https://ai.studio/apps/39c67110-b8d5-45a7-9e6b-ceb6845dc238)
 
+## 📸 Application Screenshots
+
+### 1. Login Screen
+![Login Screen](login-screen.png)
+
+### 2. Home Screen
+![Home Screen](home-screen.jpg)
+
+### 3. Attendance
+![Attendance](attendance.jpg)
+
+### 4. CIE Marks
+![CIE Marks](cie-marks.jpg)
+
+### 5. Academic Performance
+![Academic Performance](academic-performance.jpg)
+
+### 6. Timetable
+![Timetable](timetable.jpg)
+
 ## 👩‍💻 Developer
 
 **Surabhi R Vishwadnya**
