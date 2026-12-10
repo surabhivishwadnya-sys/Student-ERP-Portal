@@ -71,7 +71,7 @@ The repository uses dummy/sample data for demonstration purposes.
 
 **Surabhi R Vishwadnya**
 
-Electronics and Communication Engineering  
+Electronics and Communication Engineering Student  
 SDM College of Engineering and Technology, Dharwad
 
 [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
