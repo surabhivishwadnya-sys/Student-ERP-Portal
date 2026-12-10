@@ -78,4 +78,6 @@ SDM College of Engineering and Technology, Dharwad
 
 ---
 
-*Developed as an academic project to make student academic information more accessible through an Android application.*
+**Individual Project**
+
+This project was independently developed by me outside my academic curriculum. I worked on the application design, development, Google Sheets integration, and implementation of its academic management features to make student academic information more accessible through an Android application.
